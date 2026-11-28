@@ -4274,6 +4274,7 @@ export const dances: Dance[] = [
     songs: ["That's The Way It Goes - Anne Murray",
 	"MMMBop - Hanson",
 	"Almost Jamaica - Bellamy Brothers",
+  "Honky Tonk Badonkadonk - Trace Adkins",
 ],
     choreo: "Kelly Kaylin",
     videoLink: ["https://youtu.be/Z2tqKZMNO18?si=kM-kT7eLr_4Ezhcl",
