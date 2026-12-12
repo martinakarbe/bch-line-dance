@@ -71,8 +71,33 @@ export default async function InternPage({
             <PhotoSlider photos={photos} activeIndex={activeIndex} />
           </div>
 
+     <section className="max-w-4xl mx-auto mb-8 p-6 bg-white/60 border border-amber-900/20 rounded-xl">
+  <h2 className="text-xl font-bold mb-4">Umfrage Hermutshausen</h2>
+  
+  {/* Dieses Grid stellt beide Teile ab Tablet/PC-Breite exakt nebeneinander */}
+  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+    
+    {/* Linke Spalte: Google Formular */}
+    <div className="w-full">
+      <h3 className="font-bold mb-2">Bitte hier abstimmen</h3>
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfCdyyEo8yxfu1tQPNauzvwJBWjVjksJKUczJX6o9cMebi53w/viewform?embedded=true" width="100%" height="680">Wird geladen…
+          </iframe>
+        </div>
+
+        {/* Rechte Seite: Google Sheet Live-Ergebnisse */}
+        <div style={{ flex: '1 1 450px' }}>
+          <h3 className="font-bold text-base mb-1">Aktueller Stand</h3>
+      <p className="text-[11px] leading-tight text-gray-600 mb-2">
+        Achtung, es kann ein paar Minuten dauern, bis die Ergebnisse angezeigt werden. Bitte etwas Geduld, nicht erneut abstimmen.
+      </p>
+.
+         <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSaMrTuFFFIT0XRBLNi6yUMiH44tZkPoCoXDM5j72L_VhbRNeX6Ic_jg5XP5OHqIBBK56YHKYy_-kId/pubhtml?gid=1677520809&amp;single=true&amp;widget=true&amp;headers=false" width="100%"  height="680">Wird geladen…
+         </iframe>
+          </div>
+      </div>
+    </section> 
     <section className="max-w-4xl mx-auto mb-8 p-6 bg-white/60 border border-amber-900/20 rounded-xl">
-  <h2 className="text-xl font-bold mb-4">Umfrage 1: Breuberg</h2>
+  <h2 className="text-xl font-bold mb-4">Umfrage Breuberg</h2>
   
   {/* Dieses Grid stellt beide Teile ab Tablet/PC-Breite exakt nebeneinander */}
   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
